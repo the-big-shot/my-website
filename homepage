@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Page</title>
+</head>
+<body>
+  <h1>Hello World!</h1>
+  <p>This is my first HTML page.</p>
+  
+  <p>
+    <a href="https://discord.gg/ZJvN6CEtMe">My friend's Discord server!</a><br>
+    <a href="https://discord.gg/3qucFRte4d">My other friend's Discord server!</a><br>
+    <a href="https://discord.gg/jwxxqH56kQ">My Discord server</a>
+  </p>
+</body>
+</html>
